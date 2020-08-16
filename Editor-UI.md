@@ -9,7 +9,7 @@ Editor is composed by:
 
 ## Menu bar
 
-Here you can find common controls over the project and the program itself. Functionalities of this bar can be extended with [plugins](@177879001pj61b).
+Here you can find common controls over the project and the program itself. Functionalities of this bar can be extended with [plugins](https://github.com/rednblackgames/HyperLap2D/wiki/Plugin-System).
 
 ## Scene hierarchy
 
