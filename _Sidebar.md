@@ -1,5 +1,5 @@
 ### HyperLap2D
-  * [Getting Started](#)
+  * [Getting Started](https://github.com/rednblackgames/HyperLap2D/wiki/Getting-Started)
   * [Editor UI](#)
   * [Assets](#)
   * [Basic Tools](#)
