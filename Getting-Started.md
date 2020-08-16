@@ -1,5 +1,3 @@
-# Getting Started
-
 HyperLap2D is a powerful, platform independent, visual editor for complex 2D worlds and scenes. It helps to create scenes without hard-coding positions, and supports different screen resolutions.
 
 Currently HyperLap2D support these runtimes:
