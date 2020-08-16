@@ -1,8 +1,8 @@
 ### HyperLap2D
   * [Getting Started](https://github.com/rednblackgames/HyperLap2D/wiki/Getting-Started)
   * [Editor UI](https://github.com/rednblackgames/HyperLap2D/wiki/Editor-UI)
-  * [Assets](#)
-  * [Basic Tools](#)
+  * [Assets](https://github.com/rednblackgames/HyperLap2D/wiki/Assets)
+  * [Basic Tools](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools)
   * [Composite Items](#)
   * [Shaders](#)
   * [Physics](#)
