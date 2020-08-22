@@ -1,6 +1,6 @@
 HyperLap2D supports a wide variety of assets. To import something into your project navigate to `File → Import Resources`.
 
-![import-panel.png](/wiki/download/B20200807T000000030.png)
+![import-panel.png](images/import-panel.png)
 
 ### Supported files
 
