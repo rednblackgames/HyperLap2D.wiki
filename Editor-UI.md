@@ -35,7 +35,7 @@ Guidelines position can be locked in the current position by checking `Lock line
 
 ![sandbox_bar.png](images/sandbox_bar.png)
 
-- `Scene` : Manage multiple scenes.
+- `Scene` : Manage [multiple scenes](https://github.com/rednblackgames/HyperLap2D/wiki/Multiple-Scenes).
 
 - `Lock lines` : Lock guidelines at current position.
 
