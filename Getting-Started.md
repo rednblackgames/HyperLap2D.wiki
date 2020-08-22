@@ -11,7 +11,7 @@ HyperLap2D can manage resolution automatically for all your assets. It's importa
 
 To create a new project, navigate to `File → New Project`
 
-[Screen Image]
+![new_project](images/new_project.png)
 
 - `Project Name` : Name of your amazing project.
 
