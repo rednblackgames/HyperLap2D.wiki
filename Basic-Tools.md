@@ -1,5 +1,3 @@
-# Basic Tools
-
 Tools allow to manipulate objects on the screen.
 
 ## Pan Tool
