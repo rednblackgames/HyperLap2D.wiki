@@ -49,9 +49,9 @@ Place a `Label` on the scene. A `Label` has multiple properties.
 
 ![label-component.png](images/label-component.png)
 
-## ![+point-tool.png](images/point-tool.png) ![+directional-tool.png](images/directional-tool.png) Light Tools
+## ![+point-light.png](images/point-light.png) ![+directional-light.png](images/directional-light.png) Light Tools
 
-You can place `Point` and `Directional` lights, more info in [Lights](@174900002bp60b)
+You can place `Point` and `Directional` lights, more info in [Lights](https://github.com/rednblackgames/HyperLap2D/wiki/Lights)
 
 ## ![+polygon-tool.png](images/polygon-tool.png) Polygon Tool
 
