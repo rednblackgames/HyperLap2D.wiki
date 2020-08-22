@@ -4,4 +4,4 @@ Custom GLSL Shaders can be add to any object, including [Composites](@174899001j
 
 When import both `<name>.frag` and `<name>.vert` you'll be able to set a shader with `Shader Component` properties.
 
-![select-shader.png](images/add-shader-component.png)
+![select-shader.png](images/select-shader.png)
