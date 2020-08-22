@@ -54,6 +54,7 @@ Guidelines position can be locked in the current position by checking `Lock line
 In the Toolbox you can find all tools that you can use in HyperLap2D. Functionalities of this bar can be extended with [plugins](https://github.com/rednblackgames/HyperLap2D/wiki/Plugin-System).
 
 ![toolbox.png](images/toolbox.png)
+
 Learn more at [Basic Tools](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools) page.
 
 ### Panels
