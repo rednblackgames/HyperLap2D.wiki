@@ -64,6 +64,7 @@ List of default panels:
 
 #### Align
 Easy align multiple selected items
+
 ![align_panel.png](images/align_panel.png)
 
 #### Items Tree
