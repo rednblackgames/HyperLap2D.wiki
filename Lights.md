@@ -13,3 +13,35 @@ You have three type of Ambient Light:
 - `Bright`
 
 Learn more on box2DLights [wiki](https://github.com/libgdx/box2dlights/wiki).
+
+### Light up the scene
+
+You can add as many lights you need in your scene with Point and Cone Light tools. All settings can be controlled in properties:
+
+- `Type` : The type of the current selected light
+
+- `Ray count` : The number of light rays (more rays gives more realistic effect)
+
+- `Softness Length` : The softness value for beams tips
+
+- `Static` : Set static light
+
+- `X-Ray` : Allow light to pass through Box2D bodies
+
+- `Soft` : Set soft light
+
+- `Active` : Enable or disable the light
+
+#### Point Light
+
+- `Radius` : The radius of the light circle
+
+#### Cone Light
+
+- `Distance` : The max distance of the light
+
+- `Angle` : The angle size (in deg) of the light cone
+
+- `Direction` : The direction (in deg) of the light cone
+
+Lights may have different colors. You can control the tint in [Basic Properties](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools#basic-properties).
