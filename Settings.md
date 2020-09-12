@@ -12,6 +12,6 @@ In `Project Export` setting you can manage the export asset folder (of your game
 
 Additional Settings may appear for a particular plugin.
 
-![plugin-settings](images/plugin-settings.png)
+![plugins-settings](images/plugins-settings.png)
 
 According to your OS and intallation directory, HyperLap2D will scan the listed directories for plugins as well as for the cache directory used to store temporary files.
