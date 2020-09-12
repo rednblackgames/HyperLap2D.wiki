@@ -18,6 +18,8 @@ Learn more on box2DLights [wiki](https://github.com/libgdx/box2dlights/wiki).
 
 You can add as many lights you need in your scene with Point and Cone Light tools. All settings can be controlled in properties:
 
+![+point-light-prop.png](images/point-light-prop.png) ![+cone-light-prop.png](images/cone-light-prop.png)
+
 - `Type` : The type of the current selected light
 
 - `Ray count` : The number of light rays (more rays gives more realistic effect)
@@ -45,3 +47,13 @@ You can add as many lights you need in your scene with Point and Cone Light tool
 - `Direction` : The direction (in deg) of the light cone
 
 Lights may have different colors. You can control the tint in [Basic Properties](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools#basic-properties).
+
+#### Body Lights
+
+You can also attach to a physic body a chain light to create some cool effects. Add an additional `Light` component to an object that has both `Physics` and `Polygon`.
+
+![chain-light-prop.png](images/chain-light-prop.png)
+
+### Example
+
+![light-example.png](images/light-example.png)

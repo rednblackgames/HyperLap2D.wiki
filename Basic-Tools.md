@@ -51,7 +51,7 @@ Labels support typing and additional effects through [TypingLabel library](https
 
 ## ![+point-light.png](images/point-light.png) ![+directional-light.png](images/directional-light.png) Light Tools
 
-You can place `Point` and `Directional` lights, more info in [Lights](https://github.com/rednblackgames/HyperLap2D/wiki/Lights)
+You can place `Point` and `Cone` lights, more info in [Lights](https://github.com/rednblackgames/HyperLap2D/wiki/Lights)
 
 ## ![+polygon-tool.png](images/polygon-tool.png) Polygon Tool
 
