@@ -47,6 +47,8 @@ Place a `Label` on the scene. A `Label` has multiple properties.
 
 ![label-component.png](images/label-component.png)
 
+Labels support typing and additional effects through [TypingLabel library](https://github.com/rafaskb/typing-label). Add `Typing Label` additional component to enable.
+
 ## ![+point-light.png](images/point-light.png) ![+directional-light.png](images/directional-light.png) Light Tools
 
 You can place `Point` and `Directional` lights, more info in [Lights](https://github.com/rednblackgames/HyperLap2D/wiki/Lights)
