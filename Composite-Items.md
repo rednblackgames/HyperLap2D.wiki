@@ -12,7 +12,7 @@ To edit a Composite just double click on it.
 
 - `Automatic Resize` : Automatically resize composite bounds to match objects inside, disable before edit with [transform tool](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools#-transform-tool)
 
-## Libreries
+## Library
 
 A Composite can be stored as a _Library Item_. You can replicate the same Composite as much as you want. All Library Items are linked, any modification will be propagated to any instance.
 
@@ -20,4 +20,4 @@ To create a Library Item right click on a Composite object and hit `Add to libra
 
 ![add-to-library.png](images/add-to-library.png)
 
-Library Items will appear in [Resources Panel](@174895001bl61b#resource).
+Library Items will appear in [Resources Panel](https://github.com/rednblackgames/HyperLap2D/wiki/Editor-UI#resource).
