@@ -12,6 +12,6 @@ Custom uniform variables can be passed through [Custom Variables](https://github
 
 ### Fragment Shader Editor
 
-You can edit Fragment Shaders directly into HyperLap2D and watch changes in real time.
+You can edit Fragment Shaders directly into HyperLap2D and watch changes in real time. Click the `Edit` button in `Shader Component` properties to open Code Editor. 
 
 ![glsl-editor.png](images/glsl-editor.png)
