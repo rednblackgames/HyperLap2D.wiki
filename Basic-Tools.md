@@ -31,7 +31,7 @@ Each object could have a set on `Custom Variables` and `Tags` that may help to b
 
 Additional properties will appear according to selected object's type.
 
-## ![+selection-tool.png](images/selection-tool.png) Transform Tool
+## ![+transform-tool.png](images/transform-tool.png) Transform Tool
 
 Shortcut : `Ctrl + T`
 
