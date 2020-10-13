@@ -33,7 +33,7 @@ Additional properties will appear according to selected object's type.
 
 ## ![+selection-tool.png](images/selection-tool.png) Transform Tool
 
-Shortcut : `Ctrl + V`
+Shortcut : `Ctrl + T`
 
 Allow to scale, rotate and move objects
 
