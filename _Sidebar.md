@@ -7,6 +7,7 @@
   * [Shaders](Shaders)
   * [Physics](Physics)
   * [Lights](Lights)
+  * [Actions](Actions)
   * [Multiple Scenes](Multiple-Scenes)
   * [Multiple Screen Resolutions](Multiple-Screen-Resolutions)
   * [Settings](Settings)
