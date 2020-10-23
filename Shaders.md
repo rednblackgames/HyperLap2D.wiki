@@ -1,4 +1,4 @@
-Custom GLSL Shaders can be add to any object, including [Composites](https://github.com/rednblackgames/HyperLap2D/wiki/Composite-Items).
+Custom GLSL Shaders can be add to any object, including [Composites](/Composite-Items).
 
 ![add-shader-component.png](images/add-shader-component.png)
 
