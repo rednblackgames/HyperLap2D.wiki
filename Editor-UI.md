@@ -92,7 +92,7 @@ HyperLap2D uses [`Box2D`](https://github.com/libgdx/libgdx/wiki/Box2d) and [`Box
 
 All imported resources will be showed in this panel.
 
-![resource_panel.png](images/resource_panel.png)
+![resource-panel.png](images/resource-panel.png)
 
 It's divided in sections for: `Images`, `Animations`, `Particle Effects` and `Library Items`.
 You can insert elements into scene by drag and drop any item from this panel to Sandbox.
