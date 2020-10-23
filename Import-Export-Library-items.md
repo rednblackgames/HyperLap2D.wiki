@@ -1,4 +1,4 @@
-You can export and import [Library Items](https://github.com/rednblackgames/HyperLap2D/wiki/Composite-Items#library) into `.h2dlib` format.
+You can export and import [Library Items](Composite-Items#library) into `.h2dlib` format.
 
 #### Export
 
@@ -9,4 +9,4 @@ You can export and import [Library Items](https://github.com/rednblackgames/Hype
 
 #### Import
 
-Use [Import Panel](https://github.com/rednblackgames/HyperLap2D/wiki/Assets). HyperLap2D takes care of different resolutions ad world unit.
+Use [Import Panel](Assets). HyperLap2D takes care of different resolutions ad world unit.

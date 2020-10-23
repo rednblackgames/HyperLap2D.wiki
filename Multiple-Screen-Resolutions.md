@@ -2,4 +2,4 @@ HyperLap2D is able to manage automatically different resolutions. The default on
 
 ![resolutions.png](images/resolutions.png)
 
-There is no restriction while create a new resolution, HyperLap2D will automatically scale all your assets and atlases. However, is highly recommended to only downscale your `orig` resolution. It's important to choose the right working resolution during initial [project setup](https://github.com/rednblackgames/HyperLap2D/wiki/Getting-Started).
+There is no restriction while create a new resolution, HyperLap2D will automatically scale all your assets and atlases. However, is highly recommended to only downscale your `orig` resolution. It's important to choose the right working resolution during initial [project setup](Getting-Started).

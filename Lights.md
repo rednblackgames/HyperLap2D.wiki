@@ -1,4 +1,4 @@
-HyperLap2D uses [Box2DLights](https://github.com/libgdx/box2dlights) to simulate a realistic light system together with [Physics](https://github.com/rednblackgames/HyperLap2D/wiki/Physics).
+HyperLap2D uses [Box2DLights](https://github.com/libgdx/box2dlights) to simulate a realistic light system together with [Physics](Physics).
 
 Ambient light can be controlled in Scene Properties panel.
 
@@ -46,7 +46,7 @@ You can add as many lights you need in your scene with Point and Cone Light tool
 
 - `Direction` : The direction (in deg) of the light cone
 
-Lights may have different colors. You can control the tint in [Basic Properties](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools#basic-properties).
+Lights may have different colors. You can control the tint in [Basic Properties](Basic-Tools#basic-properties).
 
 #### Body Lights
 
