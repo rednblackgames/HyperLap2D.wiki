@@ -8,7 +8,7 @@ When import both `<name>.frag` and `<name>.vert` you'll be able to set a shader 
 
 **Uniform variables**
 
-Custom uniform variables can be passed through [Custom Variables](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools#custom-variables-and-tags). Use `_shader_<uniformProp>` as key to pass the value to Shader Program.
+Custom uniform variables can be passed through [Custom Variables](Basic-Tools#custom-variables-and-tags). Use `_shader_<uniformProp>` as key to pass the value to Shader Program.
 
 ### Fragment Shader Editor
 
