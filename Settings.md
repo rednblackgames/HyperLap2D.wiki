@@ -1,6 +1,6 @@
 With Settings you can manage both Editor, PlugIns and Project common settings. Navigate to `File → Settings`:
 
-![settings](images/settings.png)
+![settings](images/settings-2.png)
 
 ### Project Export
 
