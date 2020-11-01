@@ -174,4 +174,96 @@ It's the main container for any kind of objects that can be attached to the scen
 ```  
 
 ### Main Item
+
 Any object has different properties based on its type, however every object has a common base that describe core informations:
+- `uniqueId` : unique number that identifies the entity
+- `itemIdentifier` : unique string defined by the user identifies the entity
+- `tags` : strings array of custom defined tags
+- `customVars` : strings array of custom defined variables in the format `key:value`
+- `x` and `y` : item coordinates
+- `originX` and `originY` : local coordinates of origin position
+- `rotation` : item rotation in degree
+- `zIndex` : integer that indicate z-index in the layer
+- `layerName` : name of the layer item belong
+- `tint` : array of 4 float value (in the range 0-1) for RGBA values for the color used to multiply the texture to tint the item
+- `shaderName` : string of the name of the custom shader
+- `shape` : describe the polygon shape of the item it contains:
+  * `polygon` : array of array each contains a point of the polygon
+- `physics` : describe the physic object
+
+### sImages
+
+Images has following additional fields:
+- `imageName` : name of the texture
+- `isRepeat` : true if the image has to be repeat when container is bigger then texture size
+- `isPolygon` : true if texture should be rendered into polygon shape
+
+### sImage9patchs
+
+9-patch has following additional fields:
+- `imageName` : name of the texture
+- `width` and `height` : size of the item
+
+### sLabels
+
+Label has following additional fields:
+- `text` : string of the user defined text
+- `style` : name of the font
+- `size` : font size
+- `align` : intger that define align in [libGDX format](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/utils/Align.html)
+- `width` and `height` : size of the container box
+- `wrap` : create new line when text exceeds container width
+- `isTyping` : if typing effect should be applied
+
+### sParticleEffects
+
+Particle Effect has following additional fields:
+- `particleName` : string of the particle effect
+
+### sLights
+
+Light has following additional fields:
+- `type` : type of the light `POINT` or `CONE`
+- `rays` : number of light rays
+- `distance` : light distance in world unit
+- `directionDegree` : rotation for cone light
+- `coneDegree` : cone section size in degree
+- `softnessLength` : soft outer area
+- `isStatic` : light position should not change
+- `isXRay` : light should pass or not throught physics bodies
+- `isSoft` : anable softness
+- `isActive` : enable or disable light
+
+### sSpineAnimations
+
+Spine (see [Esoteric Software](http://esotericsoftware.com/)) has following additional fields:
+- `animationName` : name of the asset spine animation
+- `currentAnimationName` : name of Spine current playing animation
+
+### sSpriteAnimations
+
+Sprite Animation has following additional fields:
+- `animationName` : name of the sprite texture atlas
+- `fps` : frame per seconds value
+- `frameRangeMap` : each sprite texture atlas can be divided into multiple animation by difining their range, array of:
+  * `name` : name of the animation
+  * `startFrame` and `endFrame` : index of sprite atlas that difine animation range
+- `currentAnimation` : name of the current sub-animation defined as above
+- `playMode` : how the animation should be played (0 = `Normal`, 1 = `Reversed`, 2 = `LOOP`, 3 = `Reversed Loop`, 4 = `PingPong Loop`, 5 = `Random Loop`)
+
+### Actions
+
+A single action is described as a graph structure **Current version is 1**: 
+- `version` : indicate format version
+- `nodes` : array of all nodes contained in the graph:
+  * `id` : unique identifier for the node
+  * `type` : type of the node, it describe what this action should be
+  * `x` and `y` : used for graphical rapresentation
+- `connections` : array of all connections contained in the graph:
+  * `fromNode` : unique id of the source node
+  * `fromField` : name of the source field
+  * `toNode` : unique id of the destination node
+  * `toField` : name of destination field
+- `groups` : array of groups used only in graphical rapresentation:
+  * `name` : name of the group
+  * `nodes` : array of unique ids
