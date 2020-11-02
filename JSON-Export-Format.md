@@ -1,8 +1,8 @@
 **[Current Export format : 0.1.1]**
 
-HyperLap2D export data into JSON format. This makes easely to render your compositions to any engine!
+HyperLap2D export data into JSON format. This makes easily to render your compositions to any engine!
 
-Exported data are saved into `.dt` format that contains a single JSON object, file is minimized so default values are omitted. The main file is `project.dt` and contains all basic informations about your HyperLap2D project. It is organized as follow:
+Exported data are saved into `.dt` format that contains a single JSON object, file is minimized so default values are omitted. The main file is `project.dt` and contains all basic information about your HyperLap2D project. It is organized as follow:
 - `pixelToWorld` : how many pixels should be 1 World Unit
 - `originalResolution` : resolution of the original assets
     * `name` : name of the resolution
@@ -52,7 +52,7 @@ Example of `project.dt` file
 
 ## Scenes
 
-Each scene is exported in its own `.dt` file placed in `/scenes` directory. This file contains some basic informations as well as of all placed objects with their position:
+Each scene is exported in its own `.dt` file placed in `/scenes` directory. This file contains some basic information as well as of all placed objects with their position:
 
 - `sceneName` : name of the scene
 - `lightsPropertiesVO` : describe ambient light
@@ -66,7 +66,7 @@ Each scene is exported in its own `.dt` file placed in `/scenes` directory. This
     * `enabled` : boolean, true if scene use physic
     * `gravityX` : x component of gravity force
     * `gravityY` : y component of gravity force
-- `verticalGuides` : array of float values that indicate X coordinate of a vetical debug guideline
+- `verticalGuides` : array of float values that indicate X coordinate of a vertical debug guideline
 - `horizontalGuides` : array of float values that indicate X coordinate of a horizontal debug guideline
 - `composite` : description of root scene and nested composites
 
@@ -175,7 +175,7 @@ It's the main container for any kind of objects that can be attached to the scen
 
 ### Main Item
 
-Any object has different properties based on its type, however every object has a common base that describe core informations:
+Any object has different properties based on its type; however, every object has a common base that describe core information:
 - `uniqueId` : unique number that identifies the entity
 - `itemIdentifier` : unique string defined by the user identifies the entity
 - `tags` : strings array of custom defined tags
@@ -195,7 +195,7 @@ Any object has different properties based on its type, however every object has 
 
 Images has following additional fields:
 - `imageName` : name of the texture
-- `isRepeat` : true if the image has to be repeat when container is bigger then texture size
+- `isRepeat` : true if the image has to be repeat when container is bigger than texture size
 - `isPolygon` : true if texture should be rendered into polygon shape
 
 ### sImage9patchs
@@ -210,7 +210,7 @@ Label has following additional fields:
 - `text` : string of the user defined text
 - `style` : name of the font
 - `size` : font size
-- `align` : intger that define align in [libGDX format](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/utils/Align.html)
+- `align` : integer that define align in [libGDX format](https://libgdx.badlogicgames.com/ci/nightlies/docs/api/com/badlogic/gdx/utils/Align.html)
 - `width` and `height` : size of the container box
 - `wrap` : create new line when text exceeds container width
 - `isTyping` : if typing effect should be applied
@@ -230,8 +230,8 @@ Light has following additional fields:
 - `coneDegree` : cone section size in degree
 - `softnessLength` : soft outer area
 - `isStatic` : light position should not change
-- `isXRay` : light should pass or not throught physics bodies
-- `isSoft` : anable softness
+- `isXRay` : light should pass or not through physics bodies
+- `isSoft` : enable softness
 - `isActive` : enable or disable light
 
 ### sSpineAnimations
@@ -245,9 +245,9 @@ Spine (see [Esoteric Software](http://esotericsoftware.com/)) has following addi
 Sprite Animation has following additional fields:
 - `animationName` : name of the sprite texture atlas
 - `fps` : frame per seconds value
-- `frameRangeMap` : each sprite texture atlas can be divided into multiple animation by difining their range, array of:
+- `frameRangeMap` : each sprite texture atlas can be divided into multiple animation by defining their range, array of:
   * `name` : name of the animation
-  * `startFrame` and `endFrame` : index of sprite atlas that difine animation range
+  * `startFrame` and `endFrame` : index of sprite atlas that define animation range
 - `currentAnimation` : name of the current sub-animation defined as above
 - `playMode` : how the animation should be played (0 = `Normal`, 1 = `Reversed`, 2 = `LOOP`, 3 = `Reversed Loop`, 4 = `PingPong Loop`, 5 = `Random Loop`)
 
@@ -258,12 +258,12 @@ A single action is described as a graph structure **Current version is 1**:
 - `nodes` : array of all nodes contained in the graph:
   * `id` : unique identifier for the node
   * `type` : type of the node, it describe what this action should be
-  * `x` and `y` : used for graphical rapresentation
+  * `x` and `y` : used for graphical representation
 - `connections` : array of all connections contained in the graph:
   * `fromNode` : unique id of the source node
   * `fromField` : name of the source field
   * `toNode` : unique id of the destination node
   * `toField` : name of destination field
-- `groups` : array of groups used only in graphical rapresentation:
+- `groups` : array of groups used only in graphical representation:
   * `name` : name of the group
   * `nodes` : array of unique ids
