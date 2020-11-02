@@ -9,4 +9,4 @@ You can export and import [Library Items](Composite-Items#library) into `.h2dlib
 
 #### Import
 
-Use [Import Panel](Assets). HyperLap2D takes care of different resolutions ad world unit.
+Use [Import Panel](Assets). HyperLap2D takes care of different resolutions and world unit.
