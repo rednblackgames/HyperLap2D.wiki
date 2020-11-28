@@ -10,6 +10,8 @@ When import both `<name>.frag` and `<name>.vert` you'll be able to set a shader 
 
 Custom uniform variables can be passed to Shader Component with `Uniforms` panel.
 
+![custom-uniforms.png](images/custom-uniforms.png)
+
 **Default Uniform variables**
 
 HyperLap2D pass some default uniforms to any shader:
