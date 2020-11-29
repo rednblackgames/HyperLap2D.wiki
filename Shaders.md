@@ -17,6 +17,7 @@ Custom uniform variables can be passed to Shader Component with `Uniforms` panel
 HyperLap2D pass some default uniforms to any shader:
 - `u_time` : **float** time passed since renderer is started
 - `u_delta_time` : **float** delta time between frames
+- `u_atlas_coords` : **vec4** U, V, U2 and V2 coordinates of the region in texture atlas (if Entity has a `TextureRegionComponent` attached)
 
 ### Fragment Shader Editor
 
