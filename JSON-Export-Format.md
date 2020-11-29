@@ -187,6 +187,12 @@ Any object has different properties based on its type; however, every object has
 - `layerName` : name of the layer item belong
 - `tint` : array of 4 float value (in the range 0-1) for RGBA values for the color used to multiply the texture to tint the item
 - `shaderName` : string of the name of the custom shader
+- `shaderUniforms` : object of objects that contains user defined uniforms
+  * `uniformName`
+    * `type` : type of the uniform, only allowed: `int`, `float`, `vec2`, `vec3`, `vec4`
+    * `intValue` : value if uniform type is `int`
+    * `floatValue` : value if uniform type is `float`
+    * `floatValue2`, `floatValue3`, `floatValue4` : additional floats for `vec2`, `vec3` and `vec4`
 - `shape` : describe the polygon shape of the item it contains:
   * `polygon` : array of array each contains a point of the polygon
 - `physics` : describe the physic object
