@@ -17,7 +17,6 @@ Custom uniform variables can be passed to Shader Component with `Uniforms` panel
 HyperLap2D pass some default uniforms to any shader:
 - `u_time` : **float** time passed since renderer is started
 - `u_delta_time` : **float** delta time between frames
-- `u_screen_size` : **vec2** size of the entity which shader is applied in World Unit
 
 ### Fragment Shader Editor
 
