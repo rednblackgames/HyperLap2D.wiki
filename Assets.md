@@ -1,4 +1,4 @@
-HyperLap2D supports a wide variety of assets. To import something into your project navigate to `File → Import Resources`.
+HyperLap2D supports a wide variety of assets. To import something into your project navigate to `Resources → Import Resources`.
 
 ![import-panel.png](images/import-panel.png)
 
