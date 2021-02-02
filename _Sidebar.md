@@ -26,3 +26,4 @@
     * [Getting Started](libgdx---Getting-Started)
     * Extensions
       * [Spine](libgdx-Spine-extension)
+      * [Talos](libgdx-Talos-extension)
