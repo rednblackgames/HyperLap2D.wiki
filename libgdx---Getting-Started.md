@@ -1,3 +1,54 @@
-libgdx - Getting Started
+## Quick Start?
 
 [Working example](https://github.com/rednblackgames/hyperlap2d-getting-started)
+
+# Basic Integration
+
+Runtime needs to be included into your `core` project.
+```groovy
+dependencies {
+    //HyperLap2D Runtime
+    api "games.rednblack.editor:hyperlap2d-runtime-libgdx:$h2dVersion"
+
+    //Mandatory
+    api "com.badlogicgames.gdx:gdx:$gdxVersion"
+    api "com.badlogicgames.gdx:gdx-box2d:$gdxVersion"
+    api "com.badlogicgames.box2dlights:box2dlights:$box2DLightsVersion"
+    api "com.badlogicgames.gdx:gdx-freetype:$gdxVersion"
+    api "com.badlogicgames.ashley:ashley:$ashleyVersion"
+
+    //Optional - typing labels
+    api "com.rafaskoberg.gdx:typing-label:$typingLabelVersion"
+}
+```
+
+Use [compatibility table](https://github.com/rednblackgames/hyperlap2d-runtime-libgdx#support) to choose right version for each dependence.
+
+### Architecture
+HyperLap2D's libGDX runtime is based on Entity Component System (ECS) architecture using [Ashley](https://github.com/libgdx/ashley) library. If you are not familiar with this kind of design pattern, please consider to [learn more](https://en.wikipedia.org/wiki/Entity_component_system) before continue reading.
+
+### SceneLoader
+
+A `SceneLoader`is the object that helps you to setup minimal working configuration for HyperLap to work. It parse `JSON` format to build ECS Engine, Entities and all required Components to render your scenes and assets.
+
+```Java
+mCamera = new OrthographicCamera();
+mViewport = new ExtendViewport(360, 640, 0, 0, mCamera);
+
+//Initialize HyperLap2D's SceneLoader, all assets will be loaded here
+mSceneLoader = new SceneLoader();
+//Load the desired scene with custom viewport
+mSceneLoader.loadScene("MainScene", mViewport);
+```
+
+By default `SceneLoader` create a `ScreenViewPort`, in many cases this is not what you want, especially if you target Pixel per World Unit  other than 1. You can measure the size of your world using [guidelines](https://github.com/rednblackgames/HyperLap2D/wiki/Editor-UI#guidelines) in order to choose the best ViewPort for your scene.
+
+### Rendering scene
+
+### Retrieve Entities and navigate through composites 
+
+### Default Components
+
+### Actions System
+
+### Resource Management
