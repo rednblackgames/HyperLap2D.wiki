@@ -17,9 +17,10 @@
 
 ### Plugins
   * [Plugin System](Plugin-System)
-  * [9 Patch](9-Patch)
-  * [Tiles](Tiles)
-  * [Skin Composer](Skin-Composer)
+    * [9 Patch](9-Patch)
+    * [Tiles](Tiles)
+    * [Skin Composer](Skin-Composer)
+    * [Discord RPC](https://github.com/Minecraftian14/HLTDRP)
 
 ### Runtime
   * libGDX
