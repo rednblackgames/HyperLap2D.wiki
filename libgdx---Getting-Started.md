@@ -8,7 +8,7 @@ Runtime needs to be included into your `core` project.
 ```groovy
 dependencies {
     //HyperLap2D Runtime
-    api "games.rednblack.editor:hyperlap2d-runtime-libgdx:$h2dVersion"
+    api "games.rednblack.hyperlap2d:runtime-libgdx:$h2dVersion"
 
     //Mandatory
     api "com.badlogicgames.gdx:gdx:$gdxVersion"
