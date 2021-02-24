@@ -45,6 +45,23 @@ By default `SceneLoader` create a `ScreenViewPort`, in many cases this is not wh
 
 ### Rendering scene
 
+Runtime Engine already have all necessary Systems for rendering and basic entities manipulation. `SceneLoader` is a wrapper for all these features. This will make rendering very easy, just update ECS Engine.
+
+```Java
+    @Override
+    public void render() {
+        mCamera.update(); //Update camera
+
+        //Clear screen
+        Gdx.gl.glClearColor(0, 0, 0, 1);
+        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+
+        //Apply ViewPort and update SceneLoader's ECS engine
+        mViewport.apply();
+        mSceneLoader.getEngine().update(Gdx.graphics.getDeltaTime());
+    }
+```
+
 ### Retrieve Entities and navigate through composites 
 
 ### Default Components
