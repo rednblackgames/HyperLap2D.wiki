@@ -64,7 +64,28 @@ Runtime Engine already have all necessary Systems for rendering and basic entiti
 
 ### Retrieve Entities and navigate through composites 
 
+Ashley's Entities are basically empty objects, they can't contains methods or fields while any definition is provided by their Components. To help you navigate and manipulate elements you can use the `ItemWrapper` class that expose some useful methods.
+By default all objects are placed in a single root `Composite`.
+
+```Java
+ItemWrapper root = new ItemWrapper(mSceneLoader.getRoot());
+```
+
+You can navigate inside nested composites with `ItemWrapper#getChild` using object's [unique identifier](https://github.com/rednblackgames/HyperLap2D/wiki/Basic-Tools#basic-properties):
+```Java
+ItemWrapper foo = root.getChild("foo")
+```
+
 ### Default Components
+
+There are several default components created for each Entity.
+
+* `MainItemComponent` : This is present almost in any object and contains core information like entity type, identifier, unique Id, custom variables etc.
+* `TransformComponent`, `DimensionComponent` `TintComponent` `ZIndexComponent` : These are present in almost any object too and contains information like position, dimension, origin point, rotation, z-index, color etc.
+* `NodeComponent` : Is present in any `Composite Item`, it stores children references as `Entity` objects.
+* `ViewportComponent` : Can be present only on a single Entity. It's the point where rendering pipeline starts from. Usually `root` composite has this component.
+
+Specific components are created based on entity's type, for example `TextureRegionComponent`, `LabelComponent`, `ActionComponent` ,`LightObjectComponent`, `ParticleComponent`, `SpriteAnimationComponent`, `PhysicsBodyComponent` and much more. [Full list](https://github.com/rednblackgames/hyperlap2d-runtime-libgdx/tree/master/src/main/java/games/rednblack/editor/renderer/components)
 
 ### Actions System
 
