@@ -31,6 +31,8 @@ HyperLap2D's libGDX runtime is based on Entity Component System (ECS) architectu
 
 A `SceneLoader`is the object that helps you to setup minimal working configuration for HyperLap to work. It parse `JSON` format to build ECS Engine, Entities and all required Components to render your scenes and assets.
 
+**NOTE:** This runtime uses `PooledEngine`.
+
 ```Java
 mCamera = new OrthographicCamera();
 mViewport = new ExtendViewport(360, 640, 0, 0, mCamera);
@@ -48,18 +50,18 @@ By default `SceneLoader` create a `ScreenViewPort`, in many cases this is not wh
 Runtime Engine already have all necessary Systems for rendering and basic entities manipulation. `SceneLoader` is a wrapper for all these features. This will make rendering very easy, just update ECS Engine.
 
 ```Java
-    @Override
-    public void render() {
-        mCamera.update(); //Update camera
+@Override
+public void render() {
+    mCamera.update(); //Update camera
 
-        //Clear screen
-        Gdx.gl.glClearColor(0, 0, 0, 1);
-        Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
+    //Clear screen
+    Gdx.gl.glClearColor(0, 0, 0, 1);
+    Gdx.gl.glClear(GL20.GL_COLOR_BUFFER_BIT);
 
-        //Apply ViewPort and update SceneLoader's ECS engine
-        mViewport.apply();
-        mSceneLoader.getEngine().update(Gdx.graphics.getDeltaTime());
-    }
+    //Apply ViewPort and update SceneLoader's ECS engine
+    mViewport.apply();
+    mSceneLoader.getEngine().update(Gdx.graphics.getDeltaTime());
+}
 ```
 
 ### Retrieve Entities and navigate through composites 
@@ -89,4 +91,73 @@ Specific components are created based on entity's type, for example `TextureRegi
 
 ### Actions System
 
+HyperLap2D uses an Actions System similar to [libGDX's Scene2D actions](https://github.com/libgdx/libgdx/wiki/Scene2d#actions) but for ECS pattern. You can manually create actions in code, or use [Node Graph Editor](https://github.com/rednblackgames/HyperLap2D/wiki/Actions).
+
+```Java
+ActionData rotation = Actions.sequence(
+            Actions.delay(2),
+            Actions.parallel(
+                    Actions.moveBy(-30, -30, 5, Interpolation.pow2),
+                    Actions.rotateBy(180, 2, Interpolation.exp5))
+    );
+ActionData repeatData = Actions.forever(rotation);
+
+Actions.addAction(mSceneLoader.getEngine(),  entity, repeatData);
+```
+
+Load Actions from library:
+```Java
+ActionData actionData = mSceneLoader.loadActionFromLibrary("testAction");
+
+Actions.addAction(mSceneLoader.getEngine(),  entity, actionData);
+
+//Load actions with params and event listener
+ObjectMap<String, Object> params = new ObjectMap<>();
+params.put("delay", 2f);
+
+ActionData actionData = mSceneLoader.getActionFactory().loadFromLibrary("test", params, new ActionEventListener() {
+    @Override
+    public void onActionEvent(String s) {
+        System.out.println("Triggered event: " + s);
+    }
+});
+
+Actions.addAction(mSceneLoader.getEngine(),  entity, actionData);
+```
+
+### Create entities at runtime with `EntityFactory`
+
+`EntityFactory` helps you create runtime objects on the screen ready to be used with this runtime. Before create the real entity, you have describe it using a `VO` class. Common `VO`s are: `SimpleImageVO`, `Image9patchVO`, `LabelVO`, `CompositeItemVO`, `ParticleEffectVO`, `LightVO`, `SpriteAnimationVO`, `ColorPrimitiveVO`, `TalosVO`, `SpineVO`. [Full list](https://github.com/rednblackgames/hyperlap2d-runtime-libgdx/tree/master/src/main/java/games/rednblack/editor/renderer/data)
+
+```Java
+LabelVO labelVO = new LabelVO();
+labelVO.itemIdentifier = "unique_id_name";
+labelVO.text = "This is a runtime label";
+labelVO.style = "Lato";
+labelVO.size = 26;
+labelVO.layerName = "Default";
+labelVO.x = 10;
+labelVO.y = 10;
+labelVO.width = 100;
+labelVO.height = 100;
+
+Entity label = mSceneLoader.getEntityFactory().createEntity(root, labelVO);
+mSceneLoader.getEngine().addEntity(label);
+```
+**Load Composite Item from HyperLap2D's Library**
+```Java
+CompositeItemVO sheepData = mSceneLoader.loadVoFromLibrary("sheep");
+sheepData.layerName = "Default";
+sheepData.x = 100;
+sheepData.y = 100;
+
+Entity sheep = mSceneLoader.getEntityFactory().createEntity(root, sheepData);
+mSceneLoader.getEntityFactory().initAllChildren(mSceneLoader.getEngine(), sheep, sheepData.composite);
+mSceneLoader.getEngine().addEntity(sheep);
+```
+
 ### Resource Management
+
+Each asset (image, font, etc.) needs to be loaded and unloaded according to game needs. This can be done using `IResourceRetriever` interface and pass it to `SceneLoader` constructor.
+
+Methods in `IResourceRetriever` are invoked whenever `EntityFactory` needs an asset. You are free to implement this part according to needs of your game. You can use the default [`ResourceManager`](https://github.com/rednblackgames/hyperlap2d-runtime-libgdx/blob/master/src/main/java/games/rednblack/editor/renderer/resources/ResourceManager.java).
