@@ -91,7 +91,7 @@ Specific components are created based on entity's type, for example `TextureRegi
 
 ### Actions System
 
-HyperLap2D uses an Actions System similar to [libGDX's Scene2D actions](https://github.com/libgdx/libgdx/wiki/Scene2d#actions) but for ECS pattern. You can manually create actions in code, or use [Node Graph Editor](https://github.com/rednblackgames/HyperLap2D/wiki/Actions).
+HyperLap2D uses an Actions System similar to [libGDX's Scene2D actions](https://github.com/libgdx/libgdx/wiki/Scene2d#actions) but for ECS pattern. You can manually create actions in Java, or use [Node Graph Editor](https://github.com/rednblackgames/HyperLap2D/wiki/Actions).
 
 ```Java
 ActionData rotation = Actions.sequence(
@@ -127,7 +127,7 @@ Actions.addAction(mSceneLoader.getEngine(),  entity, actionData);
 
 ### Create entities at runtime with `EntityFactory`
 
-`EntityFactory` helps you create runtime objects on the screen ready to be used with this runtime. Before create the real entity, you have describe it using a `VO` class. Common `VO`s are: `SimpleImageVO`, `Image9patchVO`, `LabelVO`, `CompositeItemVO`, `ParticleEffectVO`, `LightVO`, `SpriteAnimationVO`, `ColorPrimitiveVO`, `TalosVO`, `SpineVO`. [Full list](https://github.com/rednblackgames/hyperlap2d-runtime-libgdx/tree/master/src/main/java/games/rednblack/editor/renderer/data)
+`EntityFactory` helps you create runtime objects ready to be used with this runtime. Before creating the real entity, you have to describe it using a `VO` class. Common `VO`s are: `SimpleImageVO`, `Image9patchVO`, `LabelVO`, `CompositeItemVO`, `ParticleEffectVO`, `LightVO`, `SpriteAnimationVO`, `ColorPrimitiveVO`, `TalosVO`, `SpineVO`. [Full list](https://github.com/rednblackgames/hyperlap2d-runtime-libgdx/tree/master/src/main/java/games/rednblack/editor/renderer/data)
 
 ```Java
 LabelVO labelVO = new LabelVO();
