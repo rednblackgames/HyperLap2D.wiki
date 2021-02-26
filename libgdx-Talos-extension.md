@@ -1,4 +1,4 @@
-Before runtime can render Talos VFX a custom extension needs to be loaded into `SceneLoader`
+Before runtime can render [Talos VFX](https://talosvfx.com/) a custom extension needs to be loaded into `SceneLoader`
 
 First add dependencies
 ```groovy
