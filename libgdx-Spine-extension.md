@@ -1,4 +1,4 @@
-Before runtime can render Spine Animations a custom extension needs to be loaded into `SceneLoader`
+Before runtime can render [Spine Animations](http://en.esotericsoftware.com/) a custom extension needs to be loaded into `SceneLoader`
 
 First add dependencies
 ```groovy
