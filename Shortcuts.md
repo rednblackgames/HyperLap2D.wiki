@@ -74,7 +74,7 @@ A `.keymap` file is in libGDX's JSON format as following example:
 
 To get a complete list of all action ID recognized by the editor please check [KeyBindingsLayout](https://github.com/rednblackgames/HyperLap2D/blob/master/src/main/java/games/rednblack/editor/utils/KeyBindingsLayout.java).
 
-To get a complete list of all libGDX's KeyCodes please check [Input.Keys](https://github.com/libgdx/libgdx/blob/f763cc396ac7d8fcb4af4d9289f8c883b7827a87/gdx/src/com/badlogic/gdx/Input.java#L67).
+To get a complete list of all libGDX's KeyCodes please check [Input.Keys](https://github.com/libgdx/libgdx/blob/master/gdx/src/com/badlogic/gdx/Input.java#L67).
 
 
 Custom key mapping can be switched in [Settings](Settings).
