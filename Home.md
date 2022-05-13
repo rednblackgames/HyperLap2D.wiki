@@ -1,3 +1,1 @@
-Welcome to the HyperLap2D wiki!
-
-Here you can learn how to use this tool to create something awesome!
+### HyperLap2D Wiki has moved to a dedicated website [https://rednblackgames.github.io/HyperLap2D-Wiki/](https://rednblackgames.github.io/HyperLap2D-Wiki/)!
